@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Isabel de los Santos · CV</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f2f5;
+            display: flex;
+            justify-content: center;
+            padding: 2rem 1rem;
+        }
+
+        .cv {
+            max-width: 1000px;
+            width: 100%;
+            background: white;
+            border-radius: 1.5rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            padding: 2.5rem;
+        }
+
+        .header {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid #4f46e5;
+            padding-bottom: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .header h1 {
+            font-size: 2.2rem;
+            color: #0f172a;
+        }
+
+        .header .titulo {
+            font-size: 1rem;
+            color: #4f46e5;
+            font-weight: 600;
+        }
+
+        .contacto {
+            text-align: right;
+            font-size: 0.9rem;
+            color: #334155;
+            line-height: 1.8;
+        }
+
+        .contacto a {
+            color: #4f46e5;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .contacto a:hover {
+            text-decoration: underline;
+        }
+
+        .seccion {
+            margin-bottom: 2rem;
+        }
+
+        .seccion h2 {
+            font-size: 1.3rem;
+            color: #0f172a;
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 0.3rem;
+            margin-bottom: 1rem;
+        }
+
+        .perfil p {
+            color: #334155;
+            line-height: 1.6;
+        }
+
+        .grid-dos {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+        }
+
+        .skills span {
+            display: inline-block;
+            background: #eef2ff;
+            color: #4f46e5;
+            padding: 0.3rem 0.8rem;
+            border-radius: 30px;
+            font-size: 0.8rem;
+            margin: 0.2rem 0.2rem;
+        }
+
+        .experiencia-item, .proyecto-item {
+            margin-bottom: 1.2rem;
+        }
+
+        .experiencia-item h3, .proyecto-item h3 {
+            font-size: 1rem;
+            color: #0f172a;
+        }
+
+        .experiencia-item .empresa, .proyecto-item .tecno {
+            font-size: 0.85rem;
+            color: #4f46e5;
+            font-weight: 500;
+        }
+
+        .experiencia-item .fecha, .proyecto-item .fecha {
+            font-size: 0.8rem;
+            color: #64748b;
+        }
+
+        .experiencia-item ul, .proyecto-item ul {
+            margin-top: 0.3rem;
+            padding-left: 1.2rem;
+            color: #334155;
+            font-size: 0.9rem;
+            line-height: 1.5;
+        }
+
+        .proyecto-item ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .proyecto-item ul li::before {
+            content: "✔ ";
+            color: #4f46e5;
+            font-weight: bold;
+        }
+
+        .idiomas span {
+            display: inline-block;
+            background: #f1f5f9;
+            padding: 0.2rem 0.8rem;
+            border-radius: 20px;
+            margin: 0.2rem 0.2rem;
+            font-size: 0.85rem;
+        }
+
+        @media (max-width: 700px) {
+            .header {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            .contacto {
+                text-align: left;
+                margin-top: 0.5rem;
+            }
+            .grid-dos {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="cv">
+
+    <!-- ENCABEZADO -->
+    <div class="header">
+        <div>
+            <h1>Isabel de los Santos</h1>
+            <div class="titulo">Desarrolladora Web Junior · Estudiante de Desarrollo de Software</div>
+        </div>
+        <div class="contacto">
+            📞 849-912-9851<br>
+            ✉️ idelosantos2842rt@gmail.com<br>
+            📍 Santo Domingo, RD<br>
+            🌐 <a href="https://intento-45sd.onrender.com" target="_blank">Portafolio</a> · <a href="https://www.linkedin.com/in/isabel-de-los-santos-149928374" target="_blank">LinkedIn</a>
+        </div>
+    </div>
+
+    <!-- PERFIL -->
+    <div class="seccion perfil">
+        <h2>Perfil Profesional</h2>
+        <p>Estudiante de Desarrollo de Software con enfoque práctico en el desarrollo web. Manejo de HTML, CSS y JavaScript, con capacidad para crear páginas web funcionales, responsivas y adaptadas a las necesidades del cliente. He trabajado en proyectos reales durante una pasantía en Tecca Caribe, donde participé en la maquetación y estructuración de sitios web bajo supervisión profesional. Busco mi primera oportunidad laboral en el área de desarrollo web, con modalidad remota, donde pueda aportar valor, seguir aprendiendo y crecer como profesional.</p>
+    </div>
+
+    <!-- EXPERIENCIA Y HABILIDADES -->
+    <div class="grid-dos">
+        <div class="seccion">
+            <h2>Experiencia</h2>
+            <div class="experiencia-item">
+                <h3>Pasantía en Desarrollo Web</h3>
+                <div class="empresa">Tecca Caribe · Santo Domingo, RD</div>
+                <div class="fecha">Abril – julio 2026 (3 mes)</div>
+                <ul>
+                    <li>Colaboración en proyectos de desarrollo web bajo supervisión.</li>
+                    <li>Maquetación y estructuración de páginas con HTML y CSS.</li>
+                    <li>Adaptación de diseños a diferentes dispositivos (responsive).</li>
+                    <li>Uso de Visual Studio Code y buenas prácticas de organización de código.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="seccion">
+            <h2>Habilidades</h2>
+            <div class="skills">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JavaScript</span>
+                <span>Visual Studio Code</span>
+                <span>Git (básico)</span>
+                <span>Diseño responsive</span>
+                <span>Integración WhatsApp</span>
+                <span>Trabajo en equipo</span>
+                <span>Comunicación asertiva</span>
+            </div>
+
+            <h2 style="margin-top: 2rem;">Idiomas</h2>
+            <div class="idiomas">
+                <span>🇪🇸 Español · Nativo</span>
+                <span>🇺🇸 Inglés · Básico / Lectura técnica</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- PROYECTOS -->
+    <div class="seccion">
+        <h2>Proyectos Destacados</h2>
+        <div class="grid-dos">
+            <div class="proyecto-item">
+                <h3>Portafolio personal</h3>
+                <div class="tecno">HTML, CSS, JavaScript</div>
+                <ul>
+                    <li>Sitio web con servicios, proyectos y contacto profesional.</li>
+                </ul>
+            </div>
+            <div class="proyecto-item">
+                <h3>Landing Page · Peluquería</h3>
+                <div class="tecno">HTML, CSS</div>
+                <ul>
+                    <li>Página funcional con horarios, galería y botón de WhatsApp.</li>
+                </ul>
+            </div>
+            <div class="proyecto-item">
+                <h3>Landing Page · Taller mecánico</h3>
+                <div class="tecno">HTML, CSS</div>
+                <ul>
+                    <li>Diseño con ubicación, servicios y atención automatizada.</li>
+                </ul>
+            </div>
+            <div class="proyecto-item">
+                <h3>Prototipo · Tienda de moda</h3>
+                <div class="tecno">HTML, CSS, JavaScript</div>
+                <ul>
+                    <li>Catálogo visual con integración de contacto.</li>
+                </ul>
+            </div>
+        </div>
+        <p style="margin-top: 1rem; color: #4f46e5; font-weight: 500;">🔗 Todos los proyectos están disponibles en mi <a href="https://intento-45sd.onrender.com" target="_blank" style="color: #4f46e5;">portafolio</a>.</p>
+    </div>
+
+    <!-- FORMACIÓN Y REFERENCIAS -->
+    <div class="grid-dos">
+        <div class="seccion">
+            <h2>Formación</h2>
+            <p><strong>Desarrollo de Software</strong><br>
+        (Instituto Tecnico Superior Comunitario 2025–actualidad)<br>
+            Estudios en curso con enfoque en programación, lógica, desarrollo web y buenas prácticas.</p>
+        </div>
+        <div class="seccion">
+            <h2>Referencias</h2>
+            <p style="color: #334155;">Disponibles bajo solicitud.<br>
+            También puedes ver testimonios en mi <a href="https://intento-45sd.onrender.com" target="_blank" style="color: #4f46e5;">portafolio</a>.</p>
+        </div>
+    </div>
+
+    <div style="text-align: center; margin-top: 2rem; font-size: 0.8rem; color: #94a3b8; border-top: 1px solid #e2e8f0; padding-top: 1.5rem;">
+        Isabel de los Santos · Desarrolladora Web · 2026
+    </div>
+
+</div>
+</body>
+</html>
